@@ -238,9 +238,7 @@ Résultat observé :
 * plusieurs checks rouges ;
 * message ROOTED.
 
-Capture à insérer :
 
-* RootBeer avant bypass
 
 ---
 
